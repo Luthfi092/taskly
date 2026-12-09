@@ -1,4 +1,3 @@
-
 /* GANTI TEMA TERANG DAN GELAP */
 
 $("theme").onclick = () => {

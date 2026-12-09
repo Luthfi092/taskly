@@ -1,4 +1,3 @@
-
 /* STATE GLOBAL, HELPER DOM, DAN LOCAL STORAGE */
 
 const $ = id => document.getElementById(id);
